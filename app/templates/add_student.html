@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Add Student</h2>
+
+<form method="POST">
+    {{ form.hidden_tag() }}
+
+    {{ form.full_name.label }}
+    {{ form.full_name(placeholder="Enter full name") }}
+
+    {{ form.email.label }}
+    {{ form.email(placeholder="Enter email") }}
+
+    {{ form.submit() }}
+</form>
+{% endblock %}
